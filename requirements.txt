@@ -1,0 +1,29 @@
+# ============================================================
+# Traffic Flow Counter & Speed Estimator
+# Requirements
+# ============================================================
+
+# ── Core (bắt buộc) ──────────────────────────────────────────
+opencv-python>=4.8.0          # Xử lý ảnh/video chính
+numpy>=1.24.0                  # Tính toán ma trận
+scipy>=1.10.0                  # Hungarian Algorithm (linear_sum_assignment)
+Pillow>=10.0.0                 # Hiển thị ảnh trong Tkinter
+
+# ── YOLO Backend (chọn 1 trong 2) ────────────────────────────
+# Option A: Ultralytics YOLOv8 (khuyên dùng, tốt hơn)
+ultralytics>=8.0.0
+
+# Option B: Không cần cài thêm - dùng OpenCV DNN + YOLOv3-tiny
+#   (script sẽ tự tải weights khi chạy lần đầu)
+
+# ── GUI ───────────────────────────────────────────────────────
+# tkinter đã có sẵn trong Python (không cần pip install)
+# Nếu dùng Linux và thiếu tkinter:
+#   sudo apt-get install python3-tk
+
+# ── Optional (để tăng hiệu suất) ─────────────────────────────
+# torch>=2.0.0                 # PyTorch cho YOLO chạy trên GPU
+# torchvision>=0.15.0
+
+# ── Development & Testing ─────────────────────────────────────
+pytest>=7.0.0                  # Chạy unit tests
